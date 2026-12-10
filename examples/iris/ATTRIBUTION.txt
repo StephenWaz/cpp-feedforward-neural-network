@@ -1,0 +1,11 @@
+Iris by R. A. Fisher, UCI Machine Learning Repository
+https://archive.ics.uci.edu/dataset/53/iris
+https://doi.org/10.24432/C56C76
+
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+These CSVs are prepared subsets. The project grouped identical feature profiles,
+split the data with seed 327, standardized the inputs using training statistics,
+and encoded the class names as integer labels.
+0 = Iris-setosa, 1 = Iris-versicolor, 2 = Iris-virginica

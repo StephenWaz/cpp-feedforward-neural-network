@@ -1,0 +1,13 @@
+/build*/
+/.venv/
+/.venv-plots/
+/data/
+/out/
+/.vs/
+__pycache__/
+*.pyc
+*.pdb
+*.obj
+*.exe
+*.tmp
+.DS_Store
